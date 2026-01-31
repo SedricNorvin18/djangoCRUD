@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student List</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h1>Students</h1>
+        
+        <div class="table-wrapper">
+            <table id="customers">
+                <thead>
+                    <tr>
+                        <th>Id</th>
+                        <th>First Name</th>
+                        <th>Department</th>
+                        <th colspan="2">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for x in Students %}
+                    <tr>
+                        <td>{{ x.s_id }}</td>
+                        <td>{{ x.s_name }}</td>
+                        <td>{{ x.s_dept }}</td>
+                        <td>
+                            <a href="update/{{x.id}}" class="btn-up">Update</a>
+                        </td>
+                        <td>
+                            <a href="delete/{{x.id}}" class="btn-del">Delete</a>
+                        </td>
+                    </tr>
+                    {% empty %}
+                    <tr>
+                        <td colspan="5" style="text-align: center;">No members found.</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        <div class="action-footer">
+            <a href="{% url 'create' %}" id="new3">Add New Student</a>
+        </div>
+    </div>
+</body>
+</html>

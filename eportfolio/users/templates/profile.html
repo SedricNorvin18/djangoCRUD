@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .profile-container {
+            width: 80%;
+            margin: 40px auto;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .profile-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .profile-header img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin-right: 20px;
+        }
+
+        .profile-header h2 {
+            font-size: 24px;
+            color: #333;
+            margin: 0;
+        }
+
+        .profile-header p {
+            font-size: 16px;
+            color: #666;
+            margin: 5px 0 0;
+        }
+
+        .profile-details {
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .profile-details div {
+            background-color: #fafafa;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .profile-details h3 {
+            font-size: 20px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .profile-details p {
+            font-size: 16px;
+            color: #666;
+        }
+
+        .edit-btn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+            transition: background-color 0.3s ease;
+        }
+
+        .edit-btn:hover {
+            background-color: #45a049;
+        }
+
+        @media (max-width: 768px) {
+            .profile-details {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="profile-container">
+    <div class="profile-header">
+        <img src="https://lh3.googleusercontent.com/a/ACg8ocLDi5QIs73sXZa-rHejgB31_WKOFDrbtf7jHwcA7hUZAAXJHDeY=s288-c-no" alt="Profile Picture">
+        <div>
+            <h2>Sedric Norvin Cabiles</h2>
+            <p>Information Technology Student at CCTC</p>
+        </div>
+    </div>
+
+    <div class="profile-details">
+        <div>
+            <h3>Personal Information</h3>
+            <p><strong>Email:</strong> sedric.norvin12@gmail.com</p>
+            <p><strong>Phone:</strong> +639123456789</p>
+            <p><strong>Location:</strong> Toledo City, Cebu</p>
+        </div>
+
+        <div>
+            <h3>Social Profiles</h3>
+            <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/SedricNorvin12" target="_blank">linkedin.com/in/johndoe</a></p>
+            <p><strong>GitHub:</strong> <a href="https://github.com/SedricNorvin12" target="_blank">github.com/SedricNorvin12</a></p>
+        </div>
+    </div>
+
+    <a href="edit-profile.html" class="edit-btn">Edit Profile</a>
+</div>
+
+</body>
+</html>

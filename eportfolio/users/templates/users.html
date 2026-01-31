@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users List</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 80%;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .user-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .user-item {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            margin-bottom: 10px;
+            background-color: #fafafa;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            transition: background-color 0.3s ease;
+        }
+
+        .user-item:hover {
+            background-color: #f1f1f1;
+        }
+
+        .user-item img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin-right: 20px;
+        }
+
+        .user-item div {
+            flex: 1;
+        }
+
+        .user-item h3 {
+            margin: 0;
+            color: #333;
+        }
+
+        .user-item p {
+            margin: 5px 0;
+            color: #666;
+        }
+
+        .view-profile {
+            color: #4CAF50;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .view-profile:hover {
+            text-decoration: underline;
+        }
+
+        .pagination {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .pagination a {
+            margin: 0 5px;
+            padding: 10px;
+            text-decoration: none;
+            background-color: #f4f4f4;
+            color: #333;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .pagination a:hover {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Users List</h1>
+
+    <ul class="user-list">
+        <!-- User 1 -->
+        <li class="user-item">
+            <img src="https://lh3.googleusercontent.com/a/ACg8ocLDi5QIs73sXZa-rHejgB31_WKOFDrbtf7jHwcA7hUZAAXJHDeY=s288-c-no" alt="User 1">
+            <div>
+                <h3>Sedric Norvin Cabiles</h3>
+                <p>Email: sedric.norvin12@gmail.com</p>
+                <a href="profile.html" class="view-profile">View Profile</a>
+            </div>
+        </li>
+
+        <!-- User 2 -->
+        <li class="user-item">
+            <img src="https://via.placeholder.com/50" alt="User 2">
+            <div>
+                <h3>Jane Smith</h3>
+                <p>Email: jane.smith@example.com</p>
+                <a href="profile.html" class="view-profile">View Profile</a>
+            </div>
+        </li>
+
+        <!-- User 3 -->
+        <li class="user-item">
+            <img src="https://via.placeholder.com/50" alt="User 3">
+            <div>
+                <h3>Emily Johnson</h3>
+                <p>Email: emily.johnson@example.com</p>
+                <a href="profile.html" class="view-profile">View Profile</a>
+            </div>
+        </li>
+
+        <!-- User 4 -->
+        <li class="user-item">
+            <img src="https://via.placeholder.com/50" alt="User 4">
+            <div>
+                <h3>Michael Lee</h3>
+                <p>Email: michael.lee@example.com</p>
+                <a href="profile.html" class="view-profile">View Profile</a>
+            </div>
+        </li>
+
+        <!-- User 5 -->
+        <li class="user-item">
+            <img src="https://via.placeholder.com/50" alt="User 5">
+            <div>
+                <h3>Alice Brown</h3>
+                <p>Email: alice.brown@example.com</p>
+                <a href="profile.html" class="view-profile">View Profile</a>
+            </div>
+        </li>
+    </ul>
+
+    <div class="pagination">
+        <a href="#">&#60; Prev</a>
+        <a href="#">1</a>
+        <a href="#">2</a>
+        <a href="#">3</a>
+        <a href="#">Next &#62;</a>
+    </div>
+</div>
+
+</body>
+</html>

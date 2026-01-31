@@ -1,0 +1,166 @@
+/* Modern Indigo & Slate Theme */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    /* Soft gradient background for a more "designed" look */
+    background: linear-gradient(135deg, #f6f9fc 0%, #eef2f7 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    color: #32325d;
+}
+
+/* Updated Box Container Style */
+.container, .container1 {
+    background: #31b6c298;
+    padding: 2.5rem;
+    border-radius: 16px; /* Smoother rounded corners */
+    /* Deep, soft shadow for a "floating" effect */
+    box-shadow: 0 15px 35px rgba(50, 50, 93, 0.1), 0 5px 15px rgba(0, 0, 0, 0.07);
+    width: 100%;
+    max-width: 900px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.container1 {
+    max-width: 480px; /* Slimmer for the form view */
+}
+
+h1 {
+    margin-bottom: 2rem;
+    color: #1a1f36;
+    text-align: center;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+/* Table Styles */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border: 1px solid #e6e9ef;
+}
+
+#customers {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+#customers th {
+    /* Gradient Header */
+    background: linear-gradient(to right, #5469d4, #3f51b5);
+    color: #ffffff;
+    padding: 16px;
+    text-align: left;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+}
+
+#customers td {
+    padding: 16px;
+    border-bottom: 1px solid #e6e9ef;
+    font-size: 0.95rem;
+    color: #4f566b;
+}
+
+#customers tr:hover {
+    background-color: #f8fafc;
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #4f566b;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #e6e9ef;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+    background-color: #fbfbfc;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-color: #5469d4;
+    background-color: #fff;
+    box-shadow: 0 0 0 4px rgba(84, 105, 212, 0.1);
+}
+
+/* Button Refinements */
+button#new, #new3 {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    background-color: #5469d4;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 6px rgba(50, 50, 93, 0.11), 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+button#new:hover, #new3:hover {
+    background-color: #3f51b5;
+    transform: translateY(-1px);
+    box-shadow: 0 7px 14px rgba(50, 50, 93, 0.1), 0 3px 6px rgba(0, 0, 0, 0.08);
+}
+
+#new3 {
+    display: inline-block;
+    width: auto;
+    background-color: #24b47e; /* Refreshing Green */
+    padding: 12px 24px;
+}
+
+#new3:hover {
+    background-color: #21a171;
+}
+
+/* Action Buttons */
+.btn-up, .btn-del {
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+.btn-up { background-color: #f3a333; color: #fff; }
+.btn-del { background-color: #e5424d; color: #fff; }
+
+.btn-up:hover, .btn-del:hover {
+    opacity: 0.85;
+}
+
+.action-footer {
+    margin-top: 10px;
+    display: flex;
+    justify-content: flex-end;
+}
